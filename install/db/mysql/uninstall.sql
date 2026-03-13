@@ -1,0 +1,1 @@
+DROP TABLE IF EXISTS pa_doctor_schedule;
